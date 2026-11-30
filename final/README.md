@@ -2,7 +2,8 @@
 
 A 2D farming and battle game written in C++ with raylib. Grow crops on your farm, spend the gold on an army of zombies, then send them to fight waves of enemies.
 
-![Gameplay](screenshot.png)
+![Farm scene](farm.png)
+![Battle scene](battle.png)
 
 ## How to play
 1. Press Enter or Space on the menu to start.
