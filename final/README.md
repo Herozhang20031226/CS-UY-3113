@@ -38,8 +38,4 @@ The makefile has settings for macOS (Apple Silicon), Windows (MinGW) and Linux.
 - `assets/game/`: art and audio
 
 ## My contribution
-[Write 2 to 3 sentences on what you designed and coded yourself, and what came from the course starter code.]
-
-## Credits
-Built for CS-UY 3113 at NYU Tandon.
-[List the sources of the art and music, with links.]
+I built this game on my own for CS-UY 3113. The course gave us the starter framework, including the base scene, entity and map classes and the effects and shader code taught in lecture. I wrote the game on top of it: the farming scene with its crop system, the zombie shop with unlockable and upgradable units, and the wave-based battle scene with enemies, bosses and health bars. I also used the course's effects and shader code to add fade transitions and campfire lighting.
